@@ -1,0 +1,6 @@
+@GeoDataTemplate.Api_HostAddress = http://localhost:5237
+
+GET {{GeoDataTemplate.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

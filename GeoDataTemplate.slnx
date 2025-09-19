@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GeoDataTemplate.Api/GeoDataTemplate.Api.csproj" />
+  <Project Path="GeoDataTemplate.AppHost/GeoDataTemplate.AppHost.csproj" />
+  <Project Path="GeoDataTemplate.ServiceDefaults/GeoDataTemplate.ServiceDefaults.csproj" />
+</Solution>
